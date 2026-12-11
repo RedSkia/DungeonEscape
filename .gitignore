@@ -1,0 +1,44 @@
+# .NET build output
+[Bb]in/
+[Oo]bj/
+publish/
+TestResults/
+
+# Visual Studio
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# OS
+.DS_Store
+Thumbs.db
+[Dd]esktop.ini
+
+# Editors / IDE
+.idea/
+.vs/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.swp
+*~
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Office lock/temp files
+~$*
+~WRL*.tmp
+
+# draw.io backup/temp files
+.$*.bkp
+.$*.dtmp
