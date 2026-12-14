@@ -42,3 +42,11 @@ Thumbs.db
 # draw.io backup/temp files
 .$*.bkp
 .$*.dtmp
+*.pfx
+*.pem
+*.p12
+*.key
+
+# Claude Code local state
+.claude/worktrees/
+.claude/settings.local.json
